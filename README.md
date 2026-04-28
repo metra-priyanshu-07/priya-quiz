@@ -1,12 +1,17 @@
-# Quiz
+# Brain Hub Quiz
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+An interactive quiz application built with Next.js and React.
 
-## Built with v0
+**Created by: Vanshika**
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+## Features
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_k0IXsHcd4iNSfD1N3zghEhRXYajV)
+- General Knowledge (GK) Quiz - Hinglish mein
+- C Programming Quiz
+- Data Structures & Algorithms (DSA) Quiz
+- Database Management System (DBMS) Quiz
+- Dark/Light theme support
+- Score tracking and results
 
 ## Getting Started
 
@@ -22,14 +27,14 @@ pnpm dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
+
+- Next.js
+- React
+- Tailwind CSS
+- shadcn/ui components
 
 ## Learn More
 
-To learn more, take a look at the following resources:
-
 - [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
-
-<a href="https://v0.app/chat/api/kiro/clone/Badfella3829/Quiz" alt="Open in Kiro"><img src="https://pdgvvgmkdvyeydso.public.blob.vercel-storage.com/open%20in%20kiro.svg?sanitize=true" /></a>
