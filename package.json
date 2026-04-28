@@ -1,6 +1,8 @@
 {
-  "name": "my-project",
-  "version": "0.1.0",
+  "name": "brain-hub-quiz",
+  "version": "1.0.0",
+  "description": "Interactive Quiz Application - College Project",
+  "author": "Vanshika",
   "private": true,
   "scripts": {
     "dev": "next dev",

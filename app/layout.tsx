@@ -10,7 +10,6 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: 'Brain Hub Quiz',
   description: 'Test your knowledge with interactive quizzes on GK, C Programming, DSA and DBMS',
-  generator: 'v0.app',
   icons: {
     icon: '/favicon.jpg',
   },
